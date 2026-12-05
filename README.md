@@ -63,3 +63,11 @@ For a user site repository named `<account>.github.io`, the build uses the domai
 
 The project ships with no manga records, chapter records, or sample cover/page artwork. Manga and chapter create, edit, and delete operations require Supabase and an admin account. Upload chapter pages through the Studio after assigning an admin profile.
 
+
+
+## Studio additions
+
+- In **Studio → Chapters**, select a folder containing one chapter's page images, or select a parent folder with one subfolder per chapter. Name chapter folders with the chapter number, such as 'Chapter 1 - The Beginning'. Image files are sorted by filename, so use numbered names like '001.jpg', '002.jpg'. Upload progress is shown while pages are sent.
+- Readers see a clear message if a series has no chapters, a chapter number is missing, or a chapter has no page images.
+- Users can set a profile picture from their profile page. Regular users do not see the Studio link. Admins can select several genres with checkboxes and manage manga from the Manga library tab.
+- To enable profile picture uploads, run 'supabase/profile_avatar_permissions.sql' once in the Supabase SQL Editor. The script lets signed-in users update their own profile row and write only to their own avatar folder in the public 'manga-media' bucket.
