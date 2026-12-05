@@ -14,5 +14,4 @@
 
 .intro-logo{display:block;width:min(460px,78vw);height:auto;object-fit:contain;filter:drop-shadow(0 0 35px #e5091430)}
 
-/* Remove the two diagonal light streaks visible behind the homepage sections. */
-body::before,body::after,.home::before,.home::after,.shell::before,.shell::after{content:none!important;display:none!important;background-image:none!important;box-shadow:none!important}
+.card-cover{overflow:hidden}
