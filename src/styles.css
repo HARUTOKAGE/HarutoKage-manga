@@ -11,3 +11,6 @@
 .avatar.has-avatar{overflow:hidden}.avatar.has-avatar img{width:100%;height:100%;object-fit:cover}.profile-avatar-editor{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin:4px 0 20px}.profile-avatar-preview{width:76px;height:76px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:var(--red);font-size:25px;font-weight:700}.profile-avatar-preview img{width:100%;height:100%;object-fit:cover}.profile-avatar-editor label{position:relative}.profile-avatar-editor input[type=file]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}.profile-avatar-editor small{color:#888;font-size:10px}
 
 .chapter-folder-help{color:#96949a;font-size:11px;line-height:1.7;margin:0 0 18px}.chapter-folder-field{grid-column:1/-1}
+
+/* Remove the two diagonal light streaks visible behind the homepage sections. */
+body::before,body::after,.home::before,.home::after,.shell::before,.shell::after{content:none!important;display:none!important;background-image:none!important;box-shadow:none!important}
